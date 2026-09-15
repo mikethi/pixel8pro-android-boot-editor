@@ -1,0 +1,19 @@
+Pixel 8 Pro / husky local Android boot image editor workspace
+
+Upstream:
+https://github.com/cfig/Android_boot_image_editor
+
+Target:
+Google Pixel 8 Pro / husky
+
+Purpose:
+Maintain an isolated local branch for Pixel 8 Pro image inspection and
+future parser compatibility work.
+
+Safety:
+No adb.
+No fastboot.
+No flashing.
+No AVB disabling.
+No input-image modification.
+No kernel rebuild.
